@@ -1,0 +1,110 @@
+{
+  "case_id": "case_01",
+  "allocations_json": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_29"
+      },
+      "allocation_usd": 110.0
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_110"
+      },
+      "allocation_usd": 55.0
+    }
+  ],
+  "unallocated_budget_usd": 15.0,
+  "decision_metrics_json": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_110"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_29"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_110"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 12.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_29"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 3.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [],
+  "rationale": "Funding was assigned to 2 placement(s) using the deterministic allocation results for the cost_per_outcome objective. The requested budget was $180.00; $165.00 was allocated and $15.00 remains unallocated."
+}

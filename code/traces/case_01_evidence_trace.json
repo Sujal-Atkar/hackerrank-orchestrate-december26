@@ -1,0 +1,46 @@
+{
+  "request": {
+    "case_id": "case_01",
+    "campaign_id": "campaign_03",
+    "question": "Boston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff. Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+    "as_of": "2026-06-05",
+    "decision_deadline": "2026-06-07",
+    "budget_usd": "180.0",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10.0"
+  },
+  "agent_result": {
+    "case_id": "case_01",
+    "status": "failed",
+    "analysis": null,
+    "tool_trace": [],
+    "rounds": 0,
+    "interaction_id": null,
+    "error": "ToolExecutionError: Maximum total tool calls reached."
+  },
+  "usage_records": [
+    {
+      "task": "agent_tool_loop",
+      "model": "gemini-4-hydrogen",
+      "interaction_id": "v1_ChdEZEVkYTZtMk1fWEI2OTRQNVpPaXVRcxIXRGRFZGE2bTJNX1hCNjk0UDVaT2l1UXM",
+      "latency_ms": 9624.93,
+      "input_tokens": 1252,
+      "output_tokens": 112,
+      "total_tokens": 1615
+    },
+    {
+      "task": "agent_tool_result",
+      "model": "gemini-4-hydrogen",
+      "interaction_id": "v1_ChdEZEVkYTZtMk1fWEI2OTRQNVpPaXVRcxIXRjlFZGFfZVVFUGVnNHQ0UHNOcUNtQWM",
+      "latency_ms": 7367.74,
+      "input_tokens": 3052,
+      "output_tokens": 149,
+      "total_tokens": 3412
+    }
+  ]
+}
