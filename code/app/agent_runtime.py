@@ -1,4 +1,3 @@
-
 """Runtime connecting Gemini to case-scoped evidence tools."""
 
 import json
@@ -8,6 +7,8 @@ from typing import Any
 from app.evidence_tool import build_evidence_tools
 from app.prompts import BASE_SYSTEM_INSTRUCTION
 from app.tool_loop import ManualToolLoop, ToolLoopResult
+from app.gemini_client import GeminiQuotaError, GeminiTransientError
+from app.grok_client import GrokQuotaError, GrokTransientError
 
 
 @dataclass
@@ -170,6 +171,8 @@ Do not invent evidence or source identifiers.
                 interaction_id=result.interaction_id,
             )
 
+        except (GeminiQuotaError, GeminiTransientError, GrokQuotaError, GrokTransientError):
+            raise
         except Exception as exc:
             return AgentEvidenceResult(
                 case_id=case_id,
